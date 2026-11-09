@@ -43,14 +43,4 @@
 - [AI 翻译中的六种一致性](https://dorajackcui.github.io/articles/localization-consistency/) — 用奇幻 RPG 的中译英案例拆解一致性问题。
 - [宝可梦的法语名字，藏了多少小心思？](https://dorajackcui.github.io/articles/pokemon-french-localization/) — 从御三家到胖丁，聊聊第一代宝可梦的法语译名。
 
-## 本地预览
-
-本站使用 HTML、CSS 和 JavaScript。文章从 Markdown 预生成，静态文件由 GitHub Pages 托管。用 Node.js 22 或更高版本启动预览，无需安装依赖：
-
-```sh
-npm run dev
-```
-
-打开 [localhost:4173](http://localhost:4173/)；运行 `npm run check` 检查资源链接和文章构建结果。
-
 写文章、更新设计参考包或发布站点，见[维护指南](./docs/MAINTAINING.md)。
