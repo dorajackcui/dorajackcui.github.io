@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="352" viewBox="0 0 1120 352" role="img" aria-labelledby="title">
+  <title id="title">YIZHI. — Small tools. A wider world.</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#8ba1b2" stroke-opacity=".2"/>
+    </pattern>
+    <clipPath id="plate">
+      <rect x="724" y="32" width="364" height="288" rx="12"/>
+    </clipPath>
+  </defs>
+  <rect x=".5" y=".5" width="1119" height="351" rx="20" fill="#f8f6f1" stroke="#dedad2"/>
+
+  <g fill="#242321" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="58" y="68" font-size="26" font-weight="800" letter-spacing="1">YIZHI<tspan fill="#e45b33">.</tspan></text>
+    <g font-size="82" font-weight="750" letter-spacing="-4.5">
+      <text x="54" y="170">Small tools<tspan fill="#e45b33">.</tspan></text>
+      <text x="54" y="252">A wider world<tspan fill="#e45b33">.</tspan></text>
+    </g>
+    <path d="M58 286h33" stroke="#e45b33" stroke-width="2"/>
+    <text x="105" y="291" fill="#58544e" font-size="13" font-weight="650" letter-spacing="2.25">TRANSLATION / LOCALIZATION / EVERYDAY TOOLS</text>
+  </g>
+
+  <g clip-path="url(#plate)">
+    <rect x="724" y="32" width="364" height="288" fill="#e3ebf1"/>
+    <rect x="724" y="32" width="364" height="288" fill="url(#grid)"/>
+    <circle cx="906" cy="176" r="112" fill="#edf2f6" stroke="#becdd8"/>
+    <path d="M754 176h304M906 49v254" stroke="#becdd8" stroke-dasharray="3 5"/>
+    <path d="M750 69V58h11m290 0h11v11m0 214v11h-11m-290 0h-11v-11" fill="none" stroke="#73899b" stroke-width="1.5"/>
+
+    <g transform="translate(783 105) rotate(-12 62 66)">
+      <rect x="0" y="5" width="124" height="132" rx="10" fill="#9bb1c3" opacity=".34"/>
+      <rect width="124" height="132" rx="10" fill="#fffdf7" stroke="#a6b5bf"/>
+      <path d="M16 21h21" stroke="#e45b33" stroke-width="3" stroke-linecap="round"/>
+      <path d="M36 81l13-31 13 31m-22-9h18" fill="none" stroke="#292b2c" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+      <path d="M17 103h76m-76 11h54" stroke="#c2cbd1" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(902 91) rotate(12 62 66)">
+      <rect x="0" y="5" width="124" height="132" rx="10" fill="#9bb1c3" opacity=".34"/>
+      <rect width="124" height="132" rx="10" fill="#f5f9fc" stroke="#a6b5bf"/>
+      <path d="M16 21h21" stroke="#567a95" stroke-width="3" stroke-linecap="round"/>
+      <path d="M64 51h29m-15-7v7m8 0c-2 14-12 24-24 30m8-25c4 10 13 19 24 24" fill="none" stroke="#292b2c" stroke-linecap="round" stroke-width="3.5"/>
+      <path d="M17 103h76m-76 11h54" stroke="#b3c4d0" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <path d="M770 220c23 48 100 48 135-7 26-41 56-15 89-20 16-2 29-10 39-22" fill="none" stroke="#fff7ed" stroke-width="14" stroke-linecap="round"/>
+    <path d="M770 220c23 48 100 48 135-7 26-41 56-15 89-20 16-2 29-10 39-22" fill="none" stroke="#e45b33" stroke-width="7" stroke-linecap="round"/>
+    <path d="m1020 174 14-5-4 14" fill="none" stroke="#e45b33" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="770" cy="220" r="7" fill="#e45b33"/>
+  </g>
+  <rect x="724.5" y="32.5" width="363" height="287" rx="11.5" fill="none" stroke="#ccd8e0"/>
+</svg>
