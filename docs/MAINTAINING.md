@@ -15,7 +15,7 @@ Open http://localhost:4173/ for the homepage and http://localhost:4173/reference
 
 `npm run dev` and `npm run preview` regenerate articles before starting the server. Rerun `npm run build` after editing Markdown while the server is running, then refresh the page.
 
-Checks cover local assets, anchor destinations, all three project links, external-link isolation, design tokens, JavaScript syntax, article routes and whether generated articles match their Markdown sources. Browser testing is separate from these automated checks.
+Checks cover local assets, anchor destinations, project links, external-link isolation, design tokens, JavaScript syntax, article routes and whether generated articles match their Markdown sources. Browser testing is separate from these automated checks.
 
 ## Writing articles
 

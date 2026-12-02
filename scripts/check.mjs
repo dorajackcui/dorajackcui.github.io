@@ -7,7 +7,12 @@ import { buildArticles } from './build-articles.mjs';
 const root = resolve(import.meta.dirname, '..');
 const articlePages = await buildArticles({ check: true });
 const pages = ['index.html', 'reference.html', 'notion/index.html', 'design-reference/index.html', 'project.html', ...articlePages];
-const projectUrls = ['https://momocat-yizhi.pages.dev/', 'https://momoqatools.pages.dev/', 'https://momotools.dorajackcui.workers.dev/'];
+const projectUrls = [
+  'https://momocat-yizhi.pages.dev/',
+  'https://github.com/dorajackcui/lqaHelper',
+  'https://momoqatools.pages.dev/',
+  'https://momotools.dorajackcui.workers.dev/'
+];
 
 async function checkTarget(source, target) {
   if (/^(https?:|data:|mailto:)/.test(target)) return;

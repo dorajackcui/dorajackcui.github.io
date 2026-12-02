@@ -19,19 +19,35 @@
 <table>
   <thead>
     <tr>
-      <th width="33%" scope="col"><a href="https://momocat-yizhi.pages.dev/">momoCAT</a></th>
-      <th width="33%" scope="col"><a href="https://momoqatools.pages.dev/">QAtools</a></th>
-      <th width="34%" scope="col"><a href="https://momotools.dorajackcui.workers.dev/">Tool Hub</a></th>
+      <th width="50%" scope="col"><a href="https://momocat-yizhi.pages.dev/">momoCAT</a></th>
+      <th width="50%" scope="col"><a href="https://github.com/dorajackcui/lqaHelper">LQA Helper</a></th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td align="center"><a href="https://momocat-yizhi.pages.dev/"><img src="./assets/previews/momocat-artwork.webp" alt="momoCAT：橙色丝带连接两份双语文档"></a></td>
+      <td align="center"><a href="https://github.com/dorajackcui/lqaHelper"><img src="./assets/previews/lqa-helper-artwork.webp" alt="LQA Helper：带橙色选框和标注便签的纸雕截图"></a></td>
+    </tr>
+    <tr>
+      <td align="center">桌面翻译工作站</td>
+      <td align="center">本地化 LQA 工作台</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th width="50%" scope="col"><a href="https://momoqatools.pages.dev/">QAtools</a></th>
+      <th width="50%" scope="col"><a href="https://momotools.dorajackcui.workers.dev/">Tool Hub</a></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
       <td align="center"><a href="https://momoqatools.pages.dev/"><img src="./assets/previews/qatools-artwork.webp" alt="QAtools：放大镜与校对清单"></a></td>
       <td align="center"><a href="https://momotools.dorajackcui.workers.dev/"><img src="./assets/previews/toolhub-artwork.webp" alt="Tool Hub：标签括号与并排文本"></a></td>
     </tr>
     <tr>
-      <td align="center">桌面翻译工作站</td>
       <td align="center">本地化质检工具</td>
       <td align="center">标签检查与文本对比</td>
     </tr>
